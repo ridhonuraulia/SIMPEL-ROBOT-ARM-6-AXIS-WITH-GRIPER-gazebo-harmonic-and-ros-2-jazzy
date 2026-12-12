@@ -10,7 +10,7 @@
     slider GUI.
   </description>
 
-  <maintainer email="ridho@example.com">Pro Gamer Robotic</maintainer>
+  <maintainer email="Ridho,">Progamer Robotic</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
