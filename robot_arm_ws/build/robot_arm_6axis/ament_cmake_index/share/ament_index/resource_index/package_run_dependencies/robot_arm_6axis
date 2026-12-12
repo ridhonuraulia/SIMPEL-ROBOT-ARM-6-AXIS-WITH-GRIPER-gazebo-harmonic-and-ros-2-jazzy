@@ -1,0 +1,1 @@
+ament_index_python;rclpy;std_msgs;sensor_msgs;robot_state_publisher;xacro;ros_gz_sim;ros_gz_bridge;ros_gz_interfaces;ros2_control;ros2_controllers;position_controllers;controller_manager;joint_state_broadcaster;gz_ros2_control;rviz2;joint_state_publisher_gui;python3-opencv;python3-numpy
