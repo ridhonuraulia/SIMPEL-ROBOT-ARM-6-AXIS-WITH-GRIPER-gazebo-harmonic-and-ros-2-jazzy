@@ -1,9 +1,0 @@
-/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis/CMakeFiles/uninstall.dir
-/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis/CMakeFiles/robot_arm_6axis_uninstall.dir
-/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis/CMakeFiles/test.dir
-/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis/CMakeFiles/edit_cache.dir
-/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis/CMakeFiles/rebuild_cache.dir
-/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis/CMakeFiles/list_install_components.dir
-/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis/CMakeFiles/install.dir
-/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis/CMakeFiles/install/local.dir
-/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis/CMakeFiles/install/strip.dir

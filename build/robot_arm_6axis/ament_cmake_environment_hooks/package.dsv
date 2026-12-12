@@ -1,4 +1,0 @@
-source;share/robot_arm_6axis/local_setup.bash
-source;share/robot_arm_6axis/local_setup.dsv
-source;share/robot_arm_6axis/local_setup.sh
-source;share/robot_arm_6axis/local_setup.zsh
