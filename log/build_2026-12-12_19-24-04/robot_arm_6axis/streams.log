@@ -1,0 +1,48 @@
+[0.036s] Invoking command in '/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ridho/sawit_ws/install/misi_sawit:/home/ridho/ros2_ws/install/amr_description:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/src/robot_arm_6axis -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis
+[0.317s] -- The C compiler identification is GNU 13.3.0
+[0.526s] -- The CXX compiler identification is GNU 13.3.0
+[0.562s] -- Detecting C compiler ABI info
+[0.735s] -- Detecting C compiler ABI info - done
+[0.751s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.752s] -- Detecting C compile features
+[0.753s] -- Detecting C compile features - done
+[0.774s] -- Detecting CXX compiler ABI info
+[0.985s] -- Detecting CXX compiler ABI info - done
+[1.009s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.009s] -- Detecting CXX compile features
+[1.010s] -- Detecting CXX compile features - done
+[1.020s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.230s] -- Found Python3: /home/ridho/venv-ardupilot/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.362s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.560s] -- Configuring done (1.5s)
+[1.563s] -- Generating done (0.0s)
+[1.566s] -- Build files have been written to: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis
+[1.576s] Invoked command in '/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ridho/sawit_ws/install/misi_sawit:/home/ridho/ros2_ws/install/amr_description:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/src/robot_arm_6axis -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis
+[1.579s] Invoking command in '/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ridho/sawit_ws/install/misi_sawit:/home/ridho/ros2_ws/install/amr_description:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis -- -j12 -l12
+[1.681s] Invoked command in '/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ridho/sawit_ws/install/misi_sawit:/home/ridho/ros2_ws/install/amr_description:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --build /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis -- -j12 -l12
+[1.700s] Invoking command in '/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ridho/sawit_ws/install/misi_sawit:/home/ridho/ros2_ws/install/amr_description:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis
+[1.714s] -- Install configuration: ""
+[1.715s] -- Execute custom install script
+[1.716s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/urdf/robot_arm_6axis.urdf.xacro
+[1.735s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/config/controllers.yaml
+[1.751s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/worlds/arm_world.sdf
+[1.773s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/launch/display.launch.py
+[1.795s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/launch/gazebo.launch.py
+[1.816s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/rviz/arm.rviz
+[1.840s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/lib/robot_arm_6axis/arm_slider_gui.py
+[1.856s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/ament_index/resource_index/package_run_dependencies/robot_arm_6axis
+[1.876s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/ament_index/resource_index/parent_prefix_path/robot_arm_6axis
+[1.894s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/environment/ament_prefix_path.sh
+[1.912s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/environment/ament_prefix_path.dsv
+[1.929s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/environment/path.sh
+[1.955s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/environment/path.dsv
+[1.978s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/local_setup.bash
+[1.996s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/local_setup.sh
+[2.008s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/local_setup.zsh
+[2.027s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/local_setup.dsv
+[2.046s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/package.dsv
+[2.064s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/ament_index/resource_index/packages/robot_arm_6axis
+[2.082s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/cmake/robot_arm_6axisConfig.cmake
+[2.098s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/cmake/robot_arm_6axisConfig-version.cmake
+[2.115s] -- Symlinking: /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/install/robot_arm_6axis/share/robot_arm_6axis/package.xml
+[2.132s] Invoked command in '/home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ridho/sawit_ws/install/misi_sawit:/home/ridho/ros2_ws/install/amr_description:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com VIRTUAL_ENV_PROMPT=(venv-ardupilot) /usr/bin/cmake --install /home/ridho/Documents/PROJEK_OPENCODE/robot_arm_ws/build/robot_arm_6axis
